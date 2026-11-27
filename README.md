@@ -11,7 +11,7 @@ codex plugin marketplace add glh5835/idea-refiner-codex-plugin
 codex plugin add idea-refiner@idea-refiner-codex-plugin
 ```
 
-安装后开启一个新会话，输入 `$` 并选择 `idea-refiner`。也可以直接描述你想打磨的设想。
+安装后开启一个新会话，输入 `$` 打开技能选择器，然后选择 Idea Refiner 提供的技能。它在 Codex 中的注册名是 `idea-refiner:idea-refiner`。也可以直接描述你想打磨的设想。
 
 ## 使用示例
 
