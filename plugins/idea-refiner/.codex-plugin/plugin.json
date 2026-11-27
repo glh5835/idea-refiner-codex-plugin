@@ -1,0 +1,22 @@
+{
+  "name": "idea-refiner",
+  "version": "0.1.0",
+  "description": "把尚未定型的设想打磨成可执行方案和可直接交给 Codex 的提示词。",
+  "author": {
+    "name": "glh5835",
+    "url": "https://github.com/glh5835"
+  },
+  "repository": "https://github.com/glh5835/idea-refiner-codex-plugin",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Idea Refiner",
+    "shortDescription": "把初步设想打磨成可执行方案。",
+    "longDescription": "先和你确认目标与假设，再调研并提出升级版。你采纳后，插件会交付执行方案、完成标准和可直接交给 Codex 的提示词。",
+    "developerName": "glh5835",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "defaultPrompt": [
+      "帮我打磨一个产品设想，先和我对齐目标、关键假设和范围。"
+    ]
+  }
+}
